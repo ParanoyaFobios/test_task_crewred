@@ -1,0 +1,19 @@
+services:
+  web:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      DJANGO_SECRET_KEY: change-me-in-production
+      DJANGO_DEBUG: "1"
+      DJANGO_ALLOWED_HOSTS: localhost,127.0.0.1,0.0.0.0
+      DATABASE_PATH: /app/data/db.sqlite3
+      ARTIC_API_CACHE_TIMEOUT: "3600"
+      DJANGO_SUPERUSER_USERNAME: traveler
+      DJANGO_SUPERUSER_PASSWORD: traveler
+      DJANGO_SUPERUSER_EMAIL: traveler@example.com
+    volumes:
+      - app_data:/app/data
+
+volumes:
+  app_data:

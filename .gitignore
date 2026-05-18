@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Django-specific files
+db.sqlite3
+db.sqlite3-journal
+
+# Logs and media*.log
+.DS_Store
+.idea/
+.vscode/
